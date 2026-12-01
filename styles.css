@@ -40,10 +40,18 @@ h1,h2,h3,h4,h5,h6{
 }
 /* -------------- */
 
-/* --- THEME --- */
+/* --- CUSTOM PROPERTIES --- */
 :root{
+    /* --- THEME --- */
     --accent: #1f1f1f;
     --background: #f9f5eb;
+
+    /* --- FONT SIZES --- */
+    --name: clamp(1.95rem, 2vw + .2rem, 2.55rem); /*H1*/
+    --section-title: clamp(1.728rem, 1.2rem + 1.2vw, 2.25rem); /*H2*/
+    --project-title: clamp(1.44rem, 1.2615rem + 0.8924vw, 1.9531rem); /*H3*/
+    --text: clamp(1rem, .5vw + .25rem ,1.125rem);  /*P*/
+    
 }
 /* -------------- */
 
@@ -72,6 +80,7 @@ h1,h2,h3,h4,h5,h6{
     bottom: .5rem;
     left: .5rem;
     color: var(--background);
+    font-size: var(--name);
 }
 
 .about-card{
@@ -94,6 +103,18 @@ h1,h2,h3,h4,h5,h6{
         max-width: 80%;
         margin: 0 auto;
     }
+
+h2{
+    font-size: var(--section-title);
+}
+
+h3 {
+    font-size:  var(--project-title);
+}
+
+p, address {
+    font-size: var(--text);
+}
 
 @media screen and (min-width: 600px) {
     
@@ -133,6 +154,7 @@ h1,h2,h3,h4,h5,h6{
     .hero__photo > h1 {
         top: 1.25rem;
         transform: translate(17.5rem, 0);
+        white-space: nowrap;
     }
 }
 
@@ -146,6 +168,10 @@ h1,h2,h3,h4,h5,h6{
 
     .hero__photo{
         margin: 0;
+    }
+
+    .hero__photo > h1 {
+        white-space: nowrap;
     }
 
     .about-card{
