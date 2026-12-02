@@ -44,6 +44,7 @@ h1,h2,h3,h4,h5,h6{
 :root{
     /* --- THEME --- */
     --accent: #1f1f1f;
+    --complementary: #a21232;
     --background: #f9f5eb;
 
     /* --- FONT SIZES --- */
@@ -104,7 +105,13 @@ h1,h2,h3,h4,h5,h6{
     gap: .5rem;
     justify-content: center;
     margin-top: 1.75rem;
+    font-size: 1.85rem;
 }
+
+i{
+    color: var(--complementary);
+}
+
 
 .list-container{
         max-width: 80%;
@@ -128,6 +135,8 @@ img {
     height: auto;
     display: block;
 }
+
+
 
 @media screen and (min-width: 600px) {
 
