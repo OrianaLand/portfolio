@@ -45,6 +45,7 @@ h1,h2,h3,h4,h5,h6{
     /* --- THEME --- */
     --accent: #1f1f1f;
     --complementary: #a21232;
+    --secondary: #393e46;
     --background: #f9f5eb;
 
     /* --- FONT SIZES --- */
@@ -85,6 +86,8 @@ h1,h2,h3,h4,h5,h6{
     left: .5rem;
     color: var(--background);
     font-size: var(--name);
+    text-shadow: 0 3px 6px var(--secondary);
+    z-index: 3;
 }
 
 .about-card{
@@ -99,6 +102,7 @@ h1,h2,h3,h4,h5,h6{
 
 .about-card > p{
     line-height: 150%;
+    color: var(--secondary);
 }
 .about-card__icons {
     display: flex;
