@@ -49,7 +49,7 @@ h1,h2,h3,h4,h5,h6{
     --background: #f9f5eb;
 
     /* --- FONT SIZES --- */
-    --name: clamp(2.25rem, 2vw + .2rem, 2.55rem); /*H1*/
+    --name: clamp(2.5rem, 2vw + .2rem, 2.55rem); /*H1*/
     --section-title: clamp(1.728rem, 1.2rem + 1.2vw, 2.25rem); /*H2*/
     --project-title: clamp(1.44rem, 1.2615rem + 0.8924vw, 1.9531rem); /*H3*/
     --text: clamp(1rem, .5vw + .25rem ,1.125rem);  /*P*/
@@ -58,8 +58,20 @@ h1,h2,h3,h4,h5,h6{
 /* -------------- */
 
 .hero{
-    background-color: var(--accent);
+    position: relative;
     padding: 0 1.75rem;
+}
+
+.hero::before{
+    content: "";
+    position: absolute;
+    inset: -35rem 0;
+    background-color: var(--accent);
+    z-index: -1;
+    height: 58rem;
+    transform: skewY(-14deg);
+    transform-origin: top left;
+    
 }
 
 .project-card__thumb > img,
@@ -143,6 +155,10 @@ img {
 
 
 @media screen and (min-width: 600px) {
+
+    .hero::before{
+        inset: -26rem 0;
+    }
 
     .hero {
         padding: 0 3.5rem;
@@ -238,5 +254,16 @@ img {
         }
 }
 
+@media screen and (min-width: 1000px){
+    .hero::before{
+        inset: -25rem 0;
+        height: 55rem;
+        transform: skewY(-7deg);
+    }
+
+    .hero{
+        padding: 0 0 6rem 0;
+    }
+}
 
 
