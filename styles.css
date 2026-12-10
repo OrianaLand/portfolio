@@ -59,7 +59,6 @@ h1,h2,h3,h4,h5,h6{
 
 .hero{
     position: relative;
-    padding: 0 1.75rem;
 }
 
 .hero::before{
@@ -75,7 +74,6 @@ h1,h2,h3,h4,h5,h6{
     
 }
 
-.project-card__thumb > img,
 .contact-area img {
     max-width: 20rem;
 }
@@ -133,11 +131,6 @@ i{
 }
 
 
-.list-container{
-        max-width: 80%;
-        margin: 0 auto;
-    }
-
 h2{
     font-size: var(--section-title);
 }
@@ -156,6 +149,14 @@ img {
     display: block;
 }
 
+.projects{
+    max-width: 100rem;
+    margin: auto;
+}
+
+.project-list{
+    display: grid;
+}
 
 
 @media screen and (min-width: 600px) {
@@ -164,7 +165,8 @@ img {
         inset: -26rem 0;
     }
 
-    .hero {
+    .hero,
+    .projects {
         padding: 0 3.5rem;
     }
     
@@ -183,6 +185,10 @@ img {
     .hero__photo > img {
         aspect-ratio: 4/5;
     }
+
+    .list-container{
+        max-width: 100rem;
+    }
     
     .about-card{
         margin: auto;
@@ -195,9 +201,8 @@ img {
     }
 
     .project-list{
-        display: grid;
         grid-template-columns: repeat(2, 1fr);
-        gap: 1rem;
+        gap: 2.75rem;
     }
 
     .contact-area{
@@ -257,9 +262,11 @@ img {
         text-align: start;
     }
 
-    .project-list {
-            grid-template-columns: repeat(3, 1fr);
-        }
+    .project-list{
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    
 }
 
 @media screen and (min-width: 1000px){
@@ -272,6 +279,9 @@ img {
     .hero{
         padding: 0 0 6rem 0;
     }
+
+    
 }
 
+ 
 
