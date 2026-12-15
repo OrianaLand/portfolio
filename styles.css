@@ -52,8 +52,7 @@ h1,h2,h3,h4,h5,h6{
     --name: clamp(2.5rem, 2vw + .2rem, 2.55rem); /*H1*/
     --section-title: clamp(1.728rem, 1.2rem + 1.2vw, 2.25rem); /*H2*/
     --project-title: clamp(1.1rem, 7.5cqi, 1.9rem); /*H3*/
-    --text: clamp(1rem, .5vw + .25rem ,1.125rem);  /*P*/
-    
+    --text: clamp(.85rem, .25vw + .78rem, 1rem); /*P*/    
 }
 /* -------------- */
 
@@ -200,6 +199,7 @@ img {
 .project-card__info{
     padding-top: 1rem;
     color: var(--secondary);
+    margin-right: 1.25rem;
 }
 
 
