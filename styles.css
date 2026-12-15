@@ -52,7 +52,10 @@ h1,h2,h3,h4,h5,h6{
     --name: clamp(2.5rem, 2vw + .2rem, 2.55rem); /*H1*/
     --section-title: clamp(1.728rem, 1.2rem + 1.2vw, 2.25rem); /*H2*/
     --project-title: clamp(1.1rem, 7.5cqi, 1.9rem); /*H3*/
-    --text: clamp(.85rem, .25vw + .78rem, 1rem); /*P*/    
+    --text: clamp(.85rem, .25vw + .78rem, 1rem); /*P*/   
+    
+    /* --- PADDING --- */
+    --gutter: 1.25rem;
 }
 /* -------------- */
 
@@ -202,17 +205,22 @@ img {
     margin-right: 1.25rem;
 }
 
+.hero, 
+.projects,
+footer{
+    padding-inline: var(--gutter);
+}
+
 
 @media screen and (min-width: 600px) {
+    :root { 
+        --gutter: 3.5rem;
+    }
 
     .hero::before{
         inset: -26rem 0;
     }
 
-    .hero,
-    .projects {
-        padding: 0 3.5rem;
-    }
     
     .hero__content{
         display: flow-root;
@@ -338,7 +346,7 @@ img {
     }
 
     .hero{
-        padding: 0 0 6rem 0;
+        padding-bottom: 6rem;
     }
 
     
