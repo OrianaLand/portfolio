@@ -201,10 +201,11 @@ img {
     margin-right: 1.25rem;
 }
 
-.contact-area-photo > img {
+.contact-area-photo img {
     aspect-ratio: 10/16;
     object-fit: cover;
     width: 100%;
+    max-width: 40rem;
 }
 
 .hero, 
@@ -319,9 +320,6 @@ footer{
         margin: 2rem;    
     }
 
-    .contact-area-photo > img {
-        max-width: 20rem;
-    }
     
     .contact-area-info__text{
         font-size: var(--text);
@@ -400,10 +398,8 @@ footer{
         margin-top: 5rem;
     }
 
-    .contact-area-photo > img {
-        max-width: fit-content;
+    .contact-area-photo img {
         aspect-ratio: 6/5;
-
     }
     
 
