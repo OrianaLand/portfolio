@@ -85,7 +85,7 @@ h1,h2,h3,h4,h5,h6{
     box-shadow: -5px 5px 16px -3px rgba(0,0,0,.5);
 }
 
-.hero__photo > img {
+.hero__photo img {
     object-fit: cover;
     aspect-ratio: 2/3;
 }
@@ -271,7 +271,7 @@ footer{
         margin-top: 3.5rem;
     }
 
-    .hero__photo > img {
+    .hero__photo img {
         aspect-ratio: 4/5;
     }
 
@@ -375,7 +375,7 @@ footer{
         margin: 0;
     }
 
-    .hero__photo > img {
+    .hero__photo img {
         aspect-ratio: 3/4;
     }
 
