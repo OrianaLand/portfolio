@@ -228,6 +228,7 @@ footer{
 
 .contact-area-info__text{
     margin-bottom: 1.75rem;
+    font-size: 1rem;
 }
 
 .contact-area-info__address,
@@ -238,6 +239,9 @@ footer{
 .contact-area-icons{
     margin-bottom: 3rem;
     font-size: 2.5rem;
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
 }
 
 @media screen and (min-width: 600px) {
@@ -318,12 +322,19 @@ footer{
     .contact-area-photo > img {
         max-width: 20rem;
     }
+    
+    .contact-area-info__text{
+        font-size: var(--text);
+    }
 
     .contact-area-info,
     .contact-area-photo{
         flex: 1;
     }
 
+    .contact-area-icons{
+        justify-content: flex-start;
+    }
 }
 
 @media screen and (min-width: 600px) and (max-width: 900px) {
