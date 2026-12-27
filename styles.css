@@ -212,6 +212,33 @@ img {
     padding-inline: var(--gutter);
 }
 
+footer{
+    margin-top: 7.5rem;
+    background-color: var(--accent);
+}
+
+.contact-area-info{
+    padding: 1.25rem;
+    color: var(--background);
+}
+
+.contact-area-info__title{
+    margin: .5rem 0;
+}
+
+.contact-area-info__text{
+    margin-bottom: 1.75rem;
+}
+
+.contact-area-info__address,
+.contact-area-info__email {
+    margin-bottom: 1rem;
+}
+
+.contact-area-icons{
+    margin-bottom: 3rem;
+    font-size: 2.5rem;
+}
 
 @media screen and (min-width: 600px) {
     :root { 
@@ -219,6 +246,7 @@ img {
     }
 
     footer{
+        margin-top: 15rem;
         padding-inline: var(--gutter);
     }
 
@@ -279,8 +307,21 @@ img {
         display: flex;
     }
 
-    .contact-area img {
+    .contact-area-info{
+        padding: 3rem;
+    }
+
+    .contact-area-photo{
+        margin: 2rem;    
+    }
+
+    .contact-area-photo > img {
         max-width: 20rem;
+    }
+
+    .contact-area-info,
+    .contact-area-photo{
+        flex: 1;
     }
 
 }
@@ -344,6 +385,17 @@ img {
         grid-template-columns: repeat(3, minmax(0, 25rem));
     }
 
+    footer{
+        margin-top: 5rem;
+    }
+
+    .contact-area-photo > img {
+        max-width: fit-content;
+        aspect-ratio: 6/5;
+
+    }
+    
+
     
 }
 
@@ -360,6 +412,3 @@ img {
 
     
 }
-
- 
-
