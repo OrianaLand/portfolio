@@ -21,10 +21,16 @@
       <div class="hero__content">
         <div class="hero__photo">
           <h1>Oriana Landaeta</h1>
-          <img
-            src="assets/temp-profile-pic.jpg"
-            alt="Oriana's profile picture"
-          />
+          <picture>
+            <source
+              media="(width >= 600px)"
+              srcset="assets/profile-pic-desktop.jpg"
+            />
+            <img
+              src="assets/profile-pic-mobile.jpg"
+              alt="Oriana's profile picture"
+            />
+          </picture>
         </div>
         <div class="about-card">
           <h2 class="about-card__title">About me</h2>
